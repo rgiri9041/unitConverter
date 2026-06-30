@@ -1,0 +1,52 @@
+body{
+    background-color: black;
+    padding-top: 30px;
+ }
+.container{
+    height: auto;
+    width: 700px;
+    background-color: #EBEBEB;
+    border: 5px solid white;
+    border-radius: 10px;
+    margin: 0 auto;    
+}
+#top{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    background-color: #5F3BFE;
+    padding: 30px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+.buttom{
+    background-color: #EBEBEB;
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+}
+#box{
+    margin-top: 5px;
+    background-color: white;
+    color: #474358;
+    
+}
+h4{
+    text-align: center;
+    padding-top:15px;
+}
+
+#top input{
+    width: 100px;
+    height: 40px;
+    font-size: 20px;
+    color: black;
+}
+#top button{
+    width: 100px;
+    height: 30px;
+    text-align: center;
+}
+
