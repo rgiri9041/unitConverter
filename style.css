@@ -22,7 +22,7 @@ body{
     font-weight: bold;
 }
 .buttom{
-    background-color: #EBEBEB;
+    background-color: #F3F3F3;
     text-align: center;
     width: 80%;
     margin: 0 auto;
@@ -30,7 +30,8 @@ body{
 #box{
     margin-top: 5px;
     background-color: white;
-    color: #474358;
+    color: #4F4D5F;
+    margin-bottom: 5px;
     
 }
 h4{
@@ -39,14 +40,19 @@ h4{
 }
 
 #top input{
-    width: 100px;
-    height: 40px;
+    width: 60px;
+    height: 60px;
     font-size: 20px;
     color: black;
+    border: 4px solid #9F7EFF;
 }
 #top button{
     width: 100px;
     height: 30px;
     text-align: center;
+    border: none;
+    border-radius: 3px;
 }
+ 
+ 
 

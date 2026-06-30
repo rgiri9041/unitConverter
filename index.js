@@ -22,7 +22,14 @@ button.addEventListener("click", function(){
     let pounds = inputValue * kiloToPound
     let kilos = inputValue/kiloToPound
  
-    lengthResult.textContent = `${inputValue} meters = ${feet.toFixed(3)} feet | ${inputValue} feet = ${meter.toFixed(3)}`
-    volumeResult.textContent = `${inputValue} gallons = ${liters.toFixed(3)} | ${inputValue} liters = ${gallons.toFixed(3)}`
-    massResult.textContent = `${inputValue} pounds = ${kilos.toFixed(3)} | ${inputValue} kilos = ${pounds.toFixed(3)}`
+    lengthResult.textContent = 
+    `${inputValue} meters = ${feet.toFixed(3)} feet 
+    | ${inputValue} feet = ${meter.toFixed(3)}`
+    volumeResult.textContent = 
+    `${inputValue} gallons = ${liters.toFixed(3)} 
+    | ${inputValue} liters = ${gallons.toFixed(3)}`
+    massResult.textContent = 
+    `${inputValue} pounds = ${kilos.toFixed(3)} 
+    | ${inputValue} kilos = ${pounds.toFixed(3)}`
+    inputBox.value = ""
  })
